@@ -7,3 +7,12 @@ To configure the mysql database settings in the project, you create a file calle
 | schema | battlemap | yes | The database schema the program will use |
 | dbUsername | N/A | no | The username used to access the database |
 | dbPassword | N/A | no | The password used to access the database |
+
+# Example file
+```properties
+dbUsername=testusername
+dbPassword=testpassword
+address=localhost
+port=3306
+schema=battlemap
+```
