@@ -9,7 +9,7 @@ To configure the mysql database settings in the project, you create a file calle
 | dbPassword | N/A | no | The password used to access the database |
 
 # Example file
-```properties
+```
 dbUsername=testusername
 dbPassword=testpassword
 address=localhost
