@@ -123,6 +123,7 @@ Expected Result
     Response: 200 OK
 
 Errors:
+
     Response: 400 BAD REQUEST
     Body: 00 - Unknown Image
     Meaning: Image with ID is not found on server
