@@ -64,11 +64,11 @@ Errors:
     Body: 03 - That author name is bad and the author should feel bad, it should only contain letters, numbers, dashes, and underscores
     Meaning: The author name doesn't match the required format
 
-# PUT /api/tags/{id}
+# PUT /api/images/{id}/tags
 URL Parameters:
  * id: The ID of the image to change the tags of
 
-Example URL: `/api/tags/22`
+Example URL: `/api/images/22/tags`
 
 Expected Content:
  * newTags: A json array of tags to override the image's existing tags
