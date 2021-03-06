@@ -1,6 +1,6 @@
 Map explorer allows you to upload find, and edit images, through a REST API. This page will go through each endpoint of the API
 
-# GET /api/getImage/{id}
+# GET /api/images/{id}
 URL parameters: 
 * id: The ID of the image
 
