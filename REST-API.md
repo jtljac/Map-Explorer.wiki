@@ -1,10 +1,10 @@
 Map explorer allows you to upload find, and edit images, through a REST API. This page will go through each endpoint of the API
 
-# GET /getImage
-Parameters: 
+# GET /api/getImage/{id}
+URL parameters: 
 * id: The ID of the image
 
-Example URL: `/getImages?id=20`
+Example URL: `/api/images/20`
 
 Expected Result:
 
@@ -16,7 +16,7 @@ Errors:
     Response: 400 BAD REQUEST
     Meaning: Bad ID
 
-# GET /getImages
+# GET /api/images
 Parameters:
  * search: The string to search [Rules can be found here](https://github.com/jtljac/Map-Explorer/wiki/Search-Rules), Not required
  * order: The order for the results to be in, appropriate values are name, uploader, date, or random, Not required
@@ -24,14 +24,14 @@ Parameters:
  * offset: The offset from the beginning of the results to start from, Not required
  * numperpage: The amount of map infos to return, Not required
 
-Example URL: `/getImages?search=forest%20-river&order=random&orderdir=desc&offset=200&numperpage=50`
+Example URL: `/api/images?search=forest%20-river&order=random&orderdir=desc&offset=200&numperpage=50`
 
 Expected Result
 
     Response: 200 OK
     Body: Json array of objects with reduced map details
 
-# POST /uploadImage
+# POST /api/image
 Expected Content-Type: multipart/form-data 
 Expected Content:
  * image: An image
@@ -64,11 +64,11 @@ Errors:
     Body: 03 - That author name is bad and the author should feel bad, it should only contain letters, numbers, dashes, and underscores
     Meaning: The author name doesn't match the required format
 
-# PUT /setTags/{id}
+# PUT /api/tags/{id}
 URL Parameters:
  * id: The ID of the image to change the tags of
 
-Example URL: `/setTags/22`
+Example URL: `/api/tags/22`
 
 Expected Content:
  * newTags: A json array of tags to override the image's existing tags
@@ -82,11 +82,11 @@ Errors:
     Body: Unknown Map ID
     Meaning: Image with ID is not found on server
 
-# PUT /updateImage/{id}
+# PUT /api/image/{id}
 URL Parameters:
  * id: The ID of the image to change
 
-Example URL: `/updateImage/22`
+Example URL: `/api/image/22`
 
 Expected Content:
  * name: The name of the person submitting the image
@@ -112,11 +112,11 @@ Errors:
     Body: 02 - Bad Author name, it should only contain letters, numbers, dashes, and underscores
     Meaning: The author name doesn't match the required format
 
-# DELETE /deleteImage
-Parameters:
+# DELETE /api/image/{id}
+URL Parameters:
  * id: The ID of the image to delete
 
-Example URL: `/deleteImage?id=20`
+Example URL: `/api/image/20`
 
 Expected Result
 
