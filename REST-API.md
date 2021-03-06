@@ -31,7 +31,7 @@ Expected Result
     Response: 200 OK
     Body: Json array of objects with reduced map details
 
-# POST /api/image
+# POST /api/images
 Expected Content-Type: multipart/form-data 
 Expected Content:
  * image: An image
@@ -82,7 +82,7 @@ Errors:
     Body: Unknown Map ID
     Meaning: Image with ID is not found on server
 
-# PUT /api/image/{id}
+# PUT /api/images/{id}
 URL Parameters:
  * id: The ID of the image to change
 
@@ -112,7 +112,7 @@ Errors:
     Body: 02 - Bad Author name, it should only contain letters, numbers, dashes, and underscores
     Meaning: The author name doesn't match the required format
 
-# DELETE /api/image/{id}
+# DELETE /api/images/{id}
 URL Parameters:
  * id: The ID of the image to delete
 
