@@ -116,6 +116,11 @@ Errors:
 URL Parameters:
  * id: The ID of the image to delete
 
+Query Parameters:
+ * blacklist: Whether to blacklist the image to prevent it being uploaded again
+   * Default: false
+
+
 Example URL: `/api/image/20`
 
 Expected Result
